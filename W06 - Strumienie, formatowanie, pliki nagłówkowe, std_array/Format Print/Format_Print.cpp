@@ -11,4 +11,5 @@ int main() {
     cout << tekst << '\n';
 
     print("Ocena: {:.2f}\n", ocena); //** print = Formatuje i od razu wypisuje tekst */
+    // g++ -std=c++23 Format_Print.cpp -o Format_Print.exe -lstdc++exp - command to run c++ 20 code!
 }
