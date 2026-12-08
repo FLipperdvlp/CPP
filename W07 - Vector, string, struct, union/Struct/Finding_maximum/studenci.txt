@@ -1,0 +1,10 @@
+Adam 4.5
+Jan 3.5
+Ola 5.0
+Kamil 5.0
+Anna 4.75
+Piotr 3.0
+Marek 4.25
+Julia 5.0
+Kasia 4.75
+Tomasz 3.75
