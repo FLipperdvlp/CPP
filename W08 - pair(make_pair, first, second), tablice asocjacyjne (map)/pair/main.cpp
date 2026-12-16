@@ -1,21 +1,13 @@
 #include <iostream>
-#include <map>
-
+#include <utility>
 using namespace std;
 
 int main(){
-    map<string, int> students;
+    pair<string, int> person = {"Hlib", 18}; // instead of pair we can use 'auto' so code will automaticaly identify the type of data!
+    // auto<string, intt> person = {"Hlib", 18};
 
-    students["Hlib"] = 18;
-    students["Alex"] = 19;
-    students["Max"] = 20;
-
-    cout << students["Hlib"];
-
-    for(auto x : students){
-        cout << x.first << " - ";
-        cout << x.second << endl;
-    }
+    cout << person.first << endl;
+    cout << person.second << endl;
 
     return 0;
 }
